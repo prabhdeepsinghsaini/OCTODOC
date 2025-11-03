@@ -1,0 +1,4 @@
+node_modules/
+BACKEND/node_modules/
+DASHBOARD/node_modules/
+FRONTEND/node_modules/
